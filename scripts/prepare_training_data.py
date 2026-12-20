@@ -11,7 +11,7 @@ LABEL_MAP = {
     "NEGATIVE": 0,
     "POSITIVE": 1,
     "MIXED": 2
-"NEUTRAL"
+"NEUTRAL":"3"
 }
 
 def main():
