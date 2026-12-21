@@ -26,7 +26,7 @@ def main():
     # Stratify so all classes keep their proportions
     train, val = train_test_split(
         df,
-        test_size=0.2,
+        test_size=0.4,
         random_state=42,
         stratify=df["label"]
     )
